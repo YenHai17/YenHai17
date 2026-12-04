@@ -31,4 +31,4 @@ Nền tảng lập trình, Machine Learning, tiếng Anh kỹ thuật
 
 ## Liên hệ
 
-[Email của bạn]
+haiyen17.cv@gmail.com
